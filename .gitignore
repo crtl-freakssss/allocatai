@@ -1,6 +1,4 @@
 # Environment variables & secrets
-.env
-.env.*
 !.env.example
 
 # Python
@@ -44,7 +42,6 @@ actual frontend/
 htmlcov/
 
 # IDE & Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -52,3 +49,4 @@ htmlcov/
 # Docker / DB data
 pgdata/
 postgres_data/
+config.bat
